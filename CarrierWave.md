@@ -52,4 +52,9 @@ end
 ```
 
 ## Create thumbnail
+```
+brew install imagemagick
+
+gem 'rmagick'
+```
 
