@@ -73,4 +73,7 @@ gem 'rmagick', '~> 2.15', '>= 2.15.4'
 
 gem install rmagick -v 2.15.4
 ```
-
+- Update the show view with the following: 
+```
+<%= image_tag @post.picture_url(:thumb).to_s %>
+```
