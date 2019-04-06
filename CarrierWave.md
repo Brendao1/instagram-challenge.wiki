@@ -53,8 +53,9 @@ end
 
 ## Create thumbnail
 
-I was getting an error which stopped RMagick gem installing successfully. 
-I found this: https://github.com/ttscoff/Slogger/issues/344 and installed the commands in this order (give or take!)
+- I was getting an error which stopped RMagick gem installing successfully. I found this: https://github.com/ttscoff/Slogger/issues/344 
+- Ran the commands in this order (give or take!)
+
 ```
 brew remove imagemagick
 brew install imagemagick
