@@ -46,6 +46,10 @@ end
 <%= form.file_field :picture %>
 ```
 
+## Display image on the page
+```
+<%= image_tag @post.picture_url.to_s %>
+```
+
 ## Create thumbnail
 
-<%= image_tag @post.picture_url.to_s %>
