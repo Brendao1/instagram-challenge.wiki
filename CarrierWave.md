@@ -53,8 +53,20 @@ end
 
 ## Create thumbnail
 ```
+brew remove imagemagick
 brew install imagemagick
 
-gem 'rmagick'
+brew uninstall pkg-config
+brew install pkg-config
+
+brew unlink pkg-config && brew link pkg-config
+brew remove imagemagick
+
+brew unlink imagemagick
+brew install imagemagick@6 && brew link imagemagick@6 --force
+
+gem 'rmagick', '~> 2.15', '>= 2.15.4'
+
+gem install rmagick -v 2.15.4
 ```
 
