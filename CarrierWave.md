@@ -6,7 +6,9 @@ $ gem install carrierwave
 gem 'carrierwave', '~> 1.0'
 ```
 ## Generate uploader
+```
 rails generate uploader Picture
+```
 
 - Here is the uploader class: 
 ```
